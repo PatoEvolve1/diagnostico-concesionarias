@@ -1,0 +1,8 @@
+# Biblioteca de Scrolltide: licencia de uso, sin redistribución
+.claude/skills/scrolltide-*/library/*
+!.claude/skills/scrolltide-*/library/INDEX.md
+
+node_modules/
+.env
+.env.*
+!.env.example
